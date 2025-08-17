@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProblemHunter - Share Your Daily Problems</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <h1 class="logo">ProblemHunter</h1>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#problems">Problems</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Turn Your Problems Into Solutions</h2>
+                <p>Share the problems you face daily. We create applications to solve them.</p>
+                <a href="#submit" class="cta-button">Share a Problem</a>
+            </div>
+        </section>
+
+        <section id="submit" class="submit-section">
+            <div class="container">
+                <h3>What Problem Are You Facing?</h3>
+                <form id="problem-form" class="problem-form">
+                    <div class="form-group">
+                        <label for="title">Problem Title</label>
+                        <input type="text" id="title" name="title" required placeholder="Ex: Hard to manage my daily tasks">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Detailed Description</label>
+                        <textarea id="description" name="description" required placeholder="Describe your problem in detail..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" name="category" required>
+                            <option value="">Select a category</option>
+                            <option value="productivity">Productivity</option>
+                            <option value="finance">Finance</option>
+                            <option value="health">Health</option>
+                            <option value="transport">Transportation</option>
+                            <option value="communication">Communication</option>
+                            <option value="education">Education</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="frequency">How often do you encounter this problem?</label>
+                        <select id="frequency" name="frequency" required>
+                            <option value="">Select frequency</option>
+                            <option value="daily">Daily</option>
+                            <option value="weekly">Weekly</option>
+                            <option value="monthly">Monthly</option>
+                            <option value="occasionally">Occasionally</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="impact">Impact on Your Daily Life</label>
+                        <select id="impact" name="impact" required>
+                            <option value="">Select impact</option>
+                            <option value="low">Low</option>
+                            <option value="medium">Medium</option>
+                            <option value="high">High</option>
+                            <option value="critical">Critical</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email (optional)</label>
+                        <input type="email" id="email" name="email" placeholder="To keep you updated on solutions">
+                    </div>
+                    
+                    <button type="submit" class="submit-button">Submit Problem</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="problems" class="problems-section">
+            <div class="container">
+                <h3>Recently Shared Problems</h3>
+                <div id="problems-list" class="problems-grid">
+                    <!-- Problems will be added here dynamically -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ProblemHunter. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
